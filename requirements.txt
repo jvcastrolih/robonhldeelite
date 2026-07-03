@@ -1,0 +1,5 @@
+python-telegram-bot==20.8
+beautifulsoup4==4.12.3
+requests==2.32.3
+gTTS==2.5.1
+lxml==5.2.2
